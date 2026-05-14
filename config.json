@@ -1,0 +1,6 @@
+{
+  "hostlookup_url": "https://smartweb.jmfinancialservices.in:4000/hostlookup",
+  "ssl_verify": false,
+  "version": "interactive_1.0.1"
+
+}
